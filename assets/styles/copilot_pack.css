@@ -496,6 +496,13 @@ html, body {
 /* ─── Packs Section ─── */
 .packs-section { margin-top: 80px; }
 .packs-section h2 { font-size: 2rem; margin-bottom: 40px; font-weight: 700; }
+.diagnostic-packs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+  margin-bottom: 24px;
+}
 .packs-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -511,6 +518,11 @@ html, body {
   box-sizing: border-box;
 }
 .pack-card:hover { border-color: var(--primary); transform: translateY(-4px); }
+.diagnostic-pack-card {
+  border-color: rgba(59,130,246,0.65);
+  box-shadow: 0 8px 32px rgba(59,130,246,0.12);
+}
+.diagnostic-pack-card:hover { border-color: var(--primary); }
 .pack-card h3 { font-size: 1.4rem; margin-bottom: 16px; font-weight: 600; }
 .pack-card > p { color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
 .pack-card ul { list-style: none; padding: 0; margin-bottom: 30px; }
@@ -607,6 +619,7 @@ html, body {
 @media (max-width: 1024px) {
   .challenges-grid      { grid-template-columns: 1fr; }
   .readiness-layout     { grid-template-columns: 1fr; gap: 32px; }
+  .diagnostic-packs-grid { grid-template-columns: 1fr; }
   .packs-grid           { grid-template-columns: 1fr; }
   .two-column           { grid-template-columns: 1fr !important; gap: 40px; }
 }
