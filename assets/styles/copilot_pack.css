@@ -519,6 +519,7 @@ html, body {
 }
 .pack-card:hover { border-color: var(--primary); transform: translateY(-4px); }
 .diagnostic-pack-card {
+  grid-column: 2;
   border-color: rgba(59,130,246,0.65);
   box-shadow: 0 8px 32px rgba(59,130,246,0.12);
 }
@@ -620,6 +621,7 @@ html, body {
   .challenges-grid      { grid-template-columns: 1fr; }
   .readiness-layout     { grid-template-columns: 1fr; gap: 32px; }
   .diagnostic-packs-grid { grid-template-columns: 1fr; }
+  .diagnostic-pack-card { grid-column: 1; }
   .packs-grid           { grid-template-columns: 1fr; }
   .two-column           { grid-template-columns: 1fr !important; gap: 40px; }
 }
