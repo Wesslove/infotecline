@@ -1,16 +1,20 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Le sitemap liste les URL publiques que le site souhaite voir explorées et indexées. -->
+<!-- Il n'est pas un mécanisme d'exclusion : les règles d'exclusion éventuelles se font dans robots.txt ou via d'autres directives d'indexation. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.infotecline.com/</loc>
-    <lastmod>2025-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.infotecline.com/services</loc>
-    <lastmod>2025-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://www.infotecline.com/</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/nos_solutions.html</loc></url>
+  <url><loc>https://www.infotecline.com/about.html</loc></url>
+  <url><loc>https://www.infotecline.com/contact.html</loc></url>
+  <url><loc>https://www.infotecline.com/cgv.html</loc></url>
+  <url><loc>https://www.infotecline.com/politique-confidentialite.html</loc></url>
+  <url><loc>https://www.infotecline.com/mentions-legales.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/automatisation-processus-internes.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/copilot_pack.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/copilot-studio.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/cybersecurite.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/microsoft-sharepoint.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/microsoft-teams.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/migration-microsoft-365.html</loc></url>
+  <url><loc>https://www.infotecline.com/nos-solutions/power-platform.html</loc></url>
 </urlset>

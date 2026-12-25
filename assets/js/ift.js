@@ -1,32 +1,45 @@
 // Mobile menu toggle
 function toggleMenu() {
   const menu = document.getElementById('mobileMenu');
+  if (!menu) return;
   menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
 }
 
 // Scroll to top button
 const scrollTop = document.getElementById('scrollTop');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 600) {
-    scrollTop.classList.add('show');
-  } else {
-    scrollTop.classList.remove('show');
-  }
-});
+if (scrollTop) {
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 600) {
+      scrollTop.classList.add('show');
+    } else {
+      scrollTop.classList.remove('show');
+    }
+  });
+}
 
 // Update year
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
 
 // ROI Calculator
 function calcROI() {
-  const time = parseFloat(document.getElementById('time').value || 0);
-  const people = parseInt(document.getElementById('people').value || 0, 10);
-  const rate = parseFloat(document.getElementById('rate').value || 0);
-  const weeks = parseInt(document.getElementById('weeks').value || 0, 10);
+  const timeInput = document.getElementById('time');
+  const peopleInput = document.getElementById('people');
+  const rateInput = document.getElementById('rate');
+  const weeksInput = document.getElementById('weeks');
+  const hoursOutput = document.getElementById('hours');
+  const savingsOutput = document.getElementById('savings');
+
+  if (!timeInput || !peopleInput || !rateInput || !weeksInput || !hoursOutput || !savingsOutput) return;
+
+  const time = parseFloat(timeInput.value || 0);
+  const people = parseInt(peopleInput.value || 0, 10);
+  const rate = parseFloat(rateInput.value || 0);
+  const weeks = parseInt(weeksInput.value || 0, 10);
   const hours = time * people * weeks;
   const euros = hours * rate;
-  document.getElementById('hours').textContent = new Intl.NumberFormat('fr-FR').format(hours) + ' h';
-  document.getElementById('savings').textContent = new Intl.NumberFormat('fr-FR', {style:'currency', currency:'EUR'}).format(euros);
+  hoursOutput.textContent = new Intl.NumberFormat('fr-FR').format(hours) + ' h';
+  savingsOutput.textContent = new Intl.NumberFormat('fr-FR', {style:'currency', currency:'EUR'}).format(euros);
 }
 calcROI();
 
@@ -36,6 +49,7 @@ async function sendForm(e) {
 
   const form = e.target;
   const submitBtn = form.querySelector('button[type="submit"]');
+  if (!submitBtn) return;
   const originalText = submitBtn.textContent;
 
   // Récupération des valeurs
@@ -73,18 +87,14 @@ async function sendForm(e) {
   };
 
   try {
-    // SOLUTION PROFESSIONNELLE : Power Automate HTTP Trigger sécurisé
-    const POWER_AUTOMATE_URL = 'VOTRE_URL_HTTP_POWER_AUTOMATE';
-    
-    // Clé API générée (changez-la pour votre sécurité)
-    const API_KEY = 'infotecline-contact-form-2025-secure-key-abc123xyz789';
-    
-    const response = await fetch(POWER_AUTOMATE_URL, {
+    const powerAutomateUrl = form.dataset.endpoint;
+    if (!powerAutomateUrl) {
+      throw new Error('Endpoint de formulaire non configuré');
+    }
+
+    const response = await fetch(powerAutomateUrl, {
       method: 'POST',
-      headers: { 
-        'Content-Type': 'application/json',
-        'X-API-Key': API_KEY
-      },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
     });
 
@@ -99,7 +109,7 @@ async function sendForm(e) {
   } catch (error) {
     console.error('Erreur:', error);
     // Fallback sécurisé
-    const mailto = `mailto:contact@infotecline.fr?subject=Demande site web&body=${encodeURIComponent('Nom: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
+    const mailto = `mailto:contact@infotecline.com?subject=Demande site web&body=${encodeURIComponent('Nom: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
     window.location.href = mailto;
     alert('⚠️ Envoi automatique impossible. Votre email s\'ouvre pour finaliser l\'envoi.');
   } finally {
@@ -122,6 +132,7 @@ const testimonials = document.querySelectorAll('.testimonial');
 let currentIndex = 0;
 
 function createDots() {
+  if (!dotsContainer) return;
   dotsContainer.innerHTML = '';
   testimonials.forEach((_, index) => {
     const dot = document.createElement('div');
@@ -133,6 +144,7 @@ function createDots() {
 }
 
 function updateDots() {
+  if (!dotsContainer) return;
   const dots = document.querySelectorAll('.dot');
   dots.forEach((dot, index) => {
     dot.classList.toggle('active', index === currentIndex);
@@ -140,6 +152,7 @@ function updateDots() {
 }
 
 function goToSlide(index) {
+  if (!slider) return;
   currentIndex = index;
   const slideWidth = testimonials[0].offsetWidth + 24; // 24px gap
   slider.scrollTo({
@@ -150,13 +163,14 @@ function goToSlide(index) {
 }
 
 function updateCurrentIndex() {
+  if (!slider || !testimonials.length) return;
   const slideWidth = testimonials[0].offsetWidth + 24;
   currentIndex = Math.round(slider.scrollLeft / slideWidth);
   updateDots();
 }
 
-slider.addEventListener('scroll', updateCurrentIndex);
-createDots();
+if (slider) slider.addEventListener('scroll', updateCurrentIndex);
+if (slider && dotsContainer && testimonials.length) createDots();
 
 // ===== ANIMATIONS DU ROBOT =====
 
