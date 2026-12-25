@@ -8,9 +8,9 @@
       name="description"
       content="La page que vous cherchez n'existe pas. Retournez à l'accueil d'Infotecline."
     />
-    <link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/assets/styles/styles.css" />
-    <link rel="stylesheet" href="/assets/styles/404.css" />
+    <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/styles/styles.css" />
+    <link rel="stylesheet" href="./assets/styles/404.css" />
 
     <!-- Ces deux meta n'ont aucun effet dans les navigateurs modernes :
          X-Content-Type-Options et X-Frame-Options doivent être envoyés
@@ -26,6 +26,25 @@
       http-equiv="Referrer-Policy"
       content="strict-origin-when-cross-origin"
     />
+
+    <script>
+      (function () {
+        const redirects = {
+          "/nos-solutions/contact.html": "/contact.html",
+          "/nos-solutions/politique-confidentialite.html": "/politique-confidentialite.html"
+        };
+        const path = window.location.pathname.replace(/\/$/, "");
+        const destination = redirects[path];
+        if (destination) {
+          window.location.replace(
+            window.location.origin +
+              destination +
+              window.location.search +
+              window.location.hash
+          );
+        }
+      })();
+    </script>
 
     <!-- Content Security Policy -->
     <meta
@@ -43,62 +62,39 @@
       <div class="container">
         <div class="nav">
           <a
-            href="/index.html"
+            href="./index.html"
             class="brand"
             style="text-decoration: none; color: inherit"
           >
             <div class="logo">
-              <img src="/assets/images/logo.svg" alt="logo Infotecline" />
+              <img src="./assets/images/logo.svg" alt="logo Infotecline" />
             </div>
             <span>INFOTECLINE</span>
           </a>
-          <nav>
+           <nav>
+
             <ul>
-              <li><a href="/index.html">Accueil</a></li>
-              <li>
-                <a href="/nos-solutions/migration-microsoft-365.html"
-                  >Migration M365</a
-                >
-              </li>
-              <li>
-                <a href="/nos-solutions/cybersecurite.html">Cybersécurité</a>
-              </li>
-              <li>
-                <a href="/nos-solutions/power-platform.html">Automatisation</a>
-              </li>
-              <li>
-                <a href="/nos-solutions/contact.html" class="cta-btn">Contact</a>
-              </li>
-            </ul>
-          </nav>
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./nos-solutions/migration-microsoft-365.html">Migration M365</a></li>
+            <li><a href="./nos-solutions/cybersecurite.html">Cybersécurité</a></li>
+            <li><a href="./nos-solutions/power-platform.html">Automatisation</a></li>
+            <li><a href="./nos-solutions/copilot_pack.html">Nos Packs Copilot</a></li>
+            <li><a href="./contact.html" class="cta-btn">Contact</a></li>
+          </ul>
+
+
+        </nav>
           <button class="burger" onclick="toggleMenu()" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
         </div>
         <div class="mobile-menu" id="mobileMenu">
           <ul>
-            <li><a href="/index.html" onclick="toggleMenu()">Accueil</a></li>
-            <li>
-              <a
-                href="/nos-solutions/migration-microsoft-365.html"
-                onclick="toggleMenu()"
-                >Migration M365</a
-              >
-            </li>
-            <li>
-              <a href="/nos-solutions/cybersecurite.html" onclick="toggleMenu()"
-                >Cybersécurité</a
-              >
-            </li>
-            <li>
-              <a href="/nos-solutions/power-platform.html" onclick="toggleMenu()"
-                >Automatisation</a
-              >
-            </li>
-            <li>
-              <a href="/nos-solutions/contact.html" onclick="toggleMenu()"
-                >Contact</a
-              >
-            </li>
-          </ul>
+          <li><a href="./index.html" onclick="toggleMenu()">Accueil</a></li>
+          <li><a href="./nos-solutions/migration-microsoft-365.html" onclick="toggleMenu()">Migration M365</a></li>
+          <li><a href="./nos-solutions/cybersecurite.html" onclick="toggleMenu()">Cybersécurité</a></li>
+          <li><a href="./nos-solutions/power-platform.html" onclick="toggleMenu()">Automatisation</a></li>
+          <li><a href="./nos-solutions/copilot_pack.html" onclick="toggleMenu()">Nos Packs Copilot</a></li>
+          <li><a href="./contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
         </div>
       </div>
     </header>
@@ -117,8 +113,8 @@
               obtenir de l'aide.
             </p>
             <div class="cta-row">
-              <a href="/index.html" class="cta-btn">Retour à l'accueil</a>
-              <a href="/nos-solutions/contact.html" class="cta-btn--ghost"
+              <a  href="./index.html"  class="cta-btn" style="text-decoration: none; color: inherit">Retour à l'accueil</a>
+              <a href="./contact.html" class="cta-btn--ghost"
                 >Nous contacter</a
               >
             </div>
@@ -132,7 +128,7 @@
         <div class="footer-content">
           <div>
             <a
-              href="/index.html"
+              href="./index.html"
               class="footer-brand"
               style="text-decoration: none; color: inherit"
             >
@@ -150,11 +146,9 @@
             >
           </div>
           <div class="footer-links">
-            <a href="/mentions-legales.html">Mentions légales</a>
-            <a href="/nos-solutions/politique-confidentialite.html"
-              >Politique de confidentialité</a
-            >
-            <a href="/cgv.html">CGV</a>
+        <a href="./mentions-legales.html">Mentions légales</a>
+        <a href="./politique-confidentialite.html">Politique de confidentialité</a>
+        <a href="./cgv.html">CGV</a>
           </div>
         </div>
       </div>
@@ -169,6 +163,6 @@
       ↑
     </button>
 
-    <script src="/assets/js/ift.js"></script>
+    <script src="./assets/js/ift.js"></script>
   </body>
 </html>

@@ -1,3 +1,5 @@
+# robots.txt indique aux robots d'indexation quelles zones du site ils peuvent explorer.
+# Ce fichier ne bloque pas les visiteurs humains et ne garantit pas la non-indexation d'une URL.
 User-agent: *
 Allow: /
 Sitemap: https://www.infotecline.com/sitemap.xml
