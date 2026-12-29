@@ -1,0 +1,232 @@
+.contact-page {
+  padding: 0 0 clamp(3.5rem, 7vw, 6rem);
+  background: #f7f9fc;
+  color: #101c38;
+}
+
+.contact-page-hero.page-hero--solutions .page-hero-container { max-width: 850px; }
+
+.contact-heading {
+  max-width: 760px;
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+  text-align: center;
+}
+
+.contact-eyebrow {
+  color: #55bde4;
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  margin-bottom: .65rem;
+}
+
+.contact-heading h1 {
+  font-size: clamp(2.35rem, 5vw, 4rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.contact-heading > p:last-child {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+.contact-location {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 1.5rem;
+  align-items: stretch;
+  padding: 18px;
+  border: 1px solid #dfe6f0;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(20,45,90,.12);
+}
+
+.contact-page .wrap {
+  padding-top: 80px;
+}
+
+.contact-map {
+  width: 100%;
+  min-height: 430px;
+  border: 1px solid rgb(96 165 250 / .15);
+  border-radius: 18px;
+  background: #1f2937;
+}
+
+.contact-location-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .75rem;
+  padding: 1rem .5rem;
+}
+
+.contact-location-label {
+  align-self: flex-start;
+  padding: .35rem .65rem;
+  border-radius: 999px;
+  background: rgb(59 130 246 / .12);
+  color: #0691ca;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.contact-location-copy h2,
+.contact-card h2 {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.contact-location-copy h2 {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  margin: 0;
+}
+
+.contact-location-copy h2 svg,
+.contact-card h2 svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  fill: none;
+  stroke: #0691ca;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contact-address {
+  color: #101c38;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.contact-note {
+  color: #64748b;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: .5rem;
+}
+
+.contact-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: .7rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-weight: 700;
+  transition: transform .2s, border-color .2s, background .2s;
+}
+
+.contact-button:hover {
+  transform: translateY(-2px);
+}
+
+.contact-button-primary {
+  border-color: #0691ca;
+  background: #0691ca;
+  color: #fff;
+}
+
+.contact-button-secondary {
+  background: transparent;
+  color: #101c38;
+}
+
+.contact-button-secondary:hover {
+  border-color: #0691ca;
+  color: #55bde4;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.contact-card {
+  min-height: 175px;
+  padding: 1.5rem;
+  border: 1px solid #dfe6f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(20,45,90,.08);
+  transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: rgb(96 165 250 / .45);
+  box-shadow: 0 18px 36px rgb(59 130 246 / .14);
+}
+
+.contact-card h2 {
+  font-size: 1.2rem;
+  margin: 0 0 .75rem;
+}
+
+.contact-card p {
+  color: #64748b;
+  line-height: 1.65;
+  margin-bottom: .25rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: #0691ca;
+}
+
+.contact-card a:hover {
+  color: #55bde4;
+}
+
+@media (max-width: 980px) {
+  .contact-location {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .contact-page {
+    padding: 2.5rem 0;
+  }
+
+  .contact-location {
+    padding: 10px;
+  }
+
+  .contact-map {
+    min-height: 330px;
+  }
+
+  .contact-location-copy {
+    padding: .75rem;
+  }
+
+  .contact-actions,
+  .contact-button {
+    width: 100%;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,81 @@
+.dedicated-page {
+  background:
+    radial-gradient(circle at 85% 8%, rgba(6, 145, 202, .12), transparent 28rem),
+    radial-gradient(circle at 12% 38%, rgba(0, 72, 131, .09), transparent 24rem);
+}
+
+.dedicated-page h1 {
+  text-wrap: balance;
+  letter-spacing: -.035em;
+}
+
+.dedicated-page h2 {
+  letter-spacing: -.02em;
+}
+
+.dedicated-page .migration-card,
+.dedicated-page .cyber-card,
+.dedicated-page .power-card,
+.dedicated-page .copilot-readiness,
+.dedicated-page .copilot-challenge,
+.dedicated-page .copilot-pack,
+.dedicated-page .privacy-card,
+.dedicated-page .cgv-section,
+.dedicated-page .legal-section,
+.dedicated-page .service-detail-card,
+.dedicated-page .about-partner {
+  border-radius: 18px;
+  box-shadow: 0 14px 36px rgba(2, 8, 23, .12);
+}
+
+.dedicated-page .migration-card,
+.dedicated-page .cyber-card,
+.dedicated-page .power-card,
+.dedicated-page .copilot-challenge,
+.dedicated-page .copilot-pack,
+.dedicated-page .service-detail-card {
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.dedicated-page .migration-card:hover,
+.dedicated-page .cyber-card:hover,
+.dedicated-page .power-card:hover,
+.dedicated-page .copilot-challenge:hover,
+.dedicated-page .copilot-pack:hover,
+.dedicated-page .service-detail-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(6, 145, 202, .65);
+  box-shadow: 0 20px 48px rgba(2, 8, 23, .22);
+}
+
+.dedicated-page .migration-section,
+.dedicated-page .cyber-section,
+.dedicated-page .power-section,
+.dedicated-page .cgv-content,
+.dedicated-page .legal-content,
+.dedicated-page .privacy-page {
+  padding-top: clamp(3.5rem, 6vw, 5.5rem);
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.dedicated-page a[class*="button"],
+.dedicated-page a.btn,
+.dedicated-page .packs-all,
+.dedicated-page .services-all {
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(6, 145, 202, .18);
+}
+
+@media (max-width: 700px) {
+  .dedicated-page {
+    background:
+      radial-gradient(circle at 100% 5%, rgba(6, 145, 202, .1), transparent 18rem);
+  }
+
+  .dedicated-page .migration-section,
+  .dedicated-page .cyber-section,
+  .dedicated-page .power-section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+}

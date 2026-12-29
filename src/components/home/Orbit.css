@@ -1,0 +1,23 @@
+.bot { position: relative; width: 100%; max-width: 580px; aspect-ratio: 1; margin-inline: auto; }
+.bot-glow { position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgb(59 130 246 / .35), transparent 70%); animation: bot-pulse 4s ease-in-out infinite; }
+.bot-ring { position: absolute; border: 1px solid rgb(59 130 246 / .35); border-radius: 50%; animation: bot-spin 18s linear infinite; }
+.bot-ring::after { content: ''; position: absolute; top: -5px; left: calc(50% - 5px); width: 10px; height: 10px; border-radius: 50%; background: #0691ca; box-shadow: 0 0 12px #0691ca; }
+.bot-ring.one { inset: 19%; }
+.bot-ring.two { inset: 14%; animation-duration: 26s; animation-direction: reverse; }
+.bot-ring.three { inset: 8%; animation-duration: 36s; }
+.bot img { position: absolute; inset: 28%; width: 44%; height: 44%; object-fit: contain; animation: bot-float 4s ease-in-out infinite; }
+.bot-chip { position: absolute; white-space: nowrap; padding: .7rem 1.1rem; font-size: .9rem; font-weight: 600; background: #111827; border: 1px solid #0691ca; border-radius: 10px; box-shadow: 0 0 18px rgb(59 130 246 / .35); animation: bot-float 5s ease-in-out infinite; }
+
+@keyframes bot-spin { to { transform: rotate(360deg); } }
+@keyframes bot-float { 50% { transform: translateY(-14px); } }
+@keyframes bot-pulse { 50% { transform: scale(1.2); opacity: .5; } }
+
+@media (max-width: 900px) {
+  .bot { aspect-ratio: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+  .bot-ring, .bot-glow { display: none; }
+  .bot img { position: static; width: 70%; height: auto; }
+  .bot-chip { position: static; animation: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bot * { animation: none !important; }
+}
