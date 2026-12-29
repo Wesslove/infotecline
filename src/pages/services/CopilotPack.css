@@ -1,0 +1,76 @@
+.copilot-page { background: #f7f9fc; color: #101c38; padding-bottom: 80px; }
+.copilot-page-hero.page-hero--solutions .page-hero-container { max-width: 950px; }
+.copilot-page-hero.page-hero--solutions h1 {
+  max-width: 900px;
+  font-size: clamp(2.35rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.copilot-container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+
+.copilot-readiness { margin: 80px 0 30px; padding: 32px; border: 1px solid #dfe6f0; border-radius:18px; background:#fff; box-shadow:0 12px 32px rgba(20,45,90,.08); }
+.copilot-readiness-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:48px; }
+.copilot-readiness h2,.copilot-readiness h3 { margin-bottom:12px; }
+.copilot-readiness p { color:#64748b; line-height:1.6; }
+.copilot-accent { color:#0691ca!important; font-weight:600; }
+.copilot-checklist,.copilot-challenge ul,.copilot-pack ul { list-style:none; padding:0; }
+.copilot-checklist { margin-top:24px; }
+.copilot-checklist li,.copilot-challenge li,.copilot-pack li { position:relative; padding:5px 0 5px 24px; color:#64748b; }
+.copilot-checklist li::before,.copilot-challenge li::before,.copilot-pack li::before { content:"▸"; position:absolute; left:4px; color:#0691ca; }
+.copilot-steps { list-style:none; padding:0; display:flex; flex-direction:column; gap:18px; }
+.copilot-steps li { display:flex; gap:14px; }
+.copilot-steps li > span { flex:0 0 34px; height:34px; display:grid; place-items:center; border-radius:50%; background:#0691ca; }
+.copilot-steps strong { display:block; }
+.copilot-steps p { margin:2px 0 0; font-size:.92rem; }
+.copilot-readiness-cta { grid-column:1/-1; margin-top:32px; padding-top:32px; border-top:1px solid rgba(6,145,202,.1); text-align:center; }
+.copilot-readiness-cta p { max-width:780px; margin:0 auto 24px; }
+.copilot-button,.copilot-pack-button { display:inline-block; padding:16px 32px; border-radius:8px; background:#0691ca; color:#fff; font-weight:700; text-decoration:none; }
+.copilot-button:hover,.copilot-pack-button:hover { background:#0691ca; }
+
+.copilot-challenges { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; padding-top:40px; border-top:1px solid rgba(6,145,202,.1); }
+.copilot-challenge { min-width:0; display:flex; flex-direction:column; min-height:580px; padding:32px; border:1px solid #dfe6f0; border-radius:18px; background:#fff; box-shadow:0 12px 32px rgba(20,45,90,.08); }
+.copilot-challenge:hover { border-color:#0691ca; transform:translateY(-4px); }
+.copilot-challenge-head { text-align:center; margin-bottom:28px; }
+.copilot-challenge-head span { display:block; font-size:48px; margin-bottom:16px; }
+.copilot-challenge-head h2 { font-size:1.25rem; line-height:1.3; }
+.copilot-label { align-self:flex-start; margin-bottom:20px; padding:5px 14px; border:1.5px solid rgba(245,158,11,.3); border-radius:20px; background:rgba(245,158,11,.12); color:#f59e0b; font-size:.75rem; font-weight:700; text-transform:uppercase; }
+.copilot-challenge li { font-size:.95rem; padding-left:28px; }
+.copilot-solution { margin-top:auto; padding-top:24px; }
+.copilot-solution > span { display:block; color:#0691ca; font-weight:700; margin-bottom:8px; }
+.copilot-solution strong { display:block; color:#0691ca; margin-bottom:8px; }
+.copilot-solution p { color:#64748b; line-height:1.6; }
+
+.copilot-packs { padding-top:80px; }
+.copilot-packs > h2 { margin-bottom:48px; text-align:center; font-size:clamp(2rem,4vw,3rem); }
+.copilot-packs-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.copilot-pack { display:flex; flex-direction:column; padding:32px; border:1px solid #dfe6f0; border-radius:18px; background:#fff; box-shadow:0 12px 32px rgba(20,45,90,.08); }
+.copilot-pack-diagnostic { grid-column:1/-1; border-color:rgba(6,145,202,.5); }
+.copilot-pack h3 { font-size:1.25rem; margin-bottom:12px; }
+.copilot-pack > p { color:#64748b; min-height:72px; }
+.copilot-pack ul { margin:12px 0 24px; flex:1; }
+.copilot-pack li { font-size:.92rem; }
+.copilot-pack-button { margin-top:auto; text-align:center; font-size:.85rem; }
+
+.copilot-faq { max-width:900px; margin:80px auto 0; }
+.copilot-faq header { text-align:center; margin-bottom:32px; }
+.copilot-faq header p { color:#64748b; }
+.copilot-faq details { margin-bottom:12px; border:1px solid #dfe6f0; border-radius:18px; background:#fff; box-shadow:0 12px 32px rgba(20,45,90,.08); }
+.copilot-faq summary { cursor:pointer; padding:20px; font-weight:700; list-style:none; }
+.copilot-faq summary span { display:inline-grid; place-items:center; width:28px; height:28px; margin-right:12px; border-radius:50%; background:#0691ca; }
+.copilot-faq details p { padding:0 20px 20px 60px; color:#64748b; }
+
+.copilot-final { margin-top:80px; text-align:center; }
+.copilot-final p { color:#64748b; margin-bottom:24px; }
+
+@media(max-width:900px){
+  .copilot-readiness-grid,.copilot-challenges { grid-template-columns:1fr 1fr; }
+  .copilot-packs-grid { grid-template-columns:1fr 1fr; }
+}
+@media(max-width:650px){
+  .copilot-container { width:calc(100% - 32px); }
+  .copilot-readiness-grid,.copilot-challenges,.copilot-packs-grid { grid-template-columns:1fr; }
+  .copilot-readiness { padding:24px 20px; }
+  .copilot-challenge { min-height:0; }
+  .copilot-pack-diagnostic { grid-column:auto; }
+  .copilot-faq details p { padding-left:20px; }
+}

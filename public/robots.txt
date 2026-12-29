@@ -1,0 +1,3 @@
+"User-agent: *`nAllow: /`n`nSitemap: https://www.infotecline.com/sitemap.xml" | Set-Content public/robots.txt -Encoding utf8
+"<?xml version='1.0' encoding='UTF-8'?><urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>" + (('','solutions','packs','apropos','contact','migration-m365','cybersecurite-m365','automatisation','sharepoint','teams','copilot-studio','mentions-legales','politique-confidentialite','cgv' | ForEach-Object { "<url><loc>https://www.infotecline.com/$_</loc></url>" }) -join '') + "</urlset>" | Set-Content public/sitemap.xml -Encoding utf8
+Select-String "noindex" index.html

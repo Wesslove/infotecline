@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Redirection — Infotecline</title>
+  </head>
+  <body>
+    <script>
+      try {
+        sessionStorage.setItem('infotecline-preview-redirect', window.location.href)
+      } catch (_error) {}
+      window.location.replace('/')
+    </script>
+  </body>
+</html>
