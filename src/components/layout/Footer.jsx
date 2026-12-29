@@ -33,10 +33,20 @@ const Footer = () => {
               Parlons de votre projet
               <span>↗</span>
             </Link>
+
+            <a
+              href="https://www.linkedin.com/company/infotecline-europe/posts/"
+              className="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="footer-social-icon" aria-hidden="true">in</span>
+              Suivez-nous sur LinkedIn
+            </a>
           </div>
 
           {/* Navigation */}
-          <div className="footer-column">
+          <nav className="footer-column" aria-label="Navigation entreprise">
             <h3>ENTREPRISE</h3>
             <ul>
               <li><Link to="/">Accueil</Link></li>
@@ -44,9 +54,9 @@ const Footer = () => {
               <li><Link to="/solutions">Nos solutions</Link></li>
               <li><Link to="/contact">Contact</Link></li>
             </ul>
-          </div>
+          </nav>
 
-          <div className="footer-column">
+          <nav className="footer-column" aria-label="Nos expertises">
             <h3>NOS EXPERTISES</h3>
             <ul>
               <li><Link to="/migration-m365">Migration M365</Link></li>
@@ -54,11 +64,11 @@ const Footer = () => {
               <li><Link to="/automatisation">Automatisation</Link></li>
               <li><Link to="/packs">Packs Copilot</Link></li>
             </ul>
-          </div>
+          </nav>
 
           {/* Contact */}
-          <div className="footer-column footer-contact">
-            <h3>CONTACT</h3>
+          <section className="footer-column footer-contact" aria-labelledby="footer-contact-title">
+            <h3 id="footer-contact-title">CONTACT</h3>
 
             <ul>
               <li>
@@ -77,7 +87,7 @@ const Footer = () => {
             <Link to="/contact" className="footer-contact-link">
               Nous contacter <span>→</span>
             </Link>
-          </div>
+          </section>
 
         </div>
 
